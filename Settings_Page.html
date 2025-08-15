@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ES">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings Page</title>
+    <link rel="stylesheet" href="Styles_Page.css"/>
+</head>
+
+<body>
+    <div id="sidenav">
+        <nav>
+            <ul class="Columna_Izquierda">
+
+                <div class="logo_navbar">
+                    <img src="https://dcdn-us.mitiendanube.com/stores/805/533/products/sr-x-6b15a84d3b3e85df5217291135041191-640-0.png" alt="Si esta imagen no les carga, puto el que lo lea">
+                </div>
+
+                <button class="nav-btn" onclick="mostrarSeccion('settings-content'); mostrarSubseccionAjustes('profile-btn-content')" id="button_settings" type="button">
+                    <img src="https://static.thenounproject.com/png/2747966-200.png" width="50px" height="50px"alt="">
+                    <br>
+                    <span class="buttons_text">Configuraciones</span>
+                </button>
+            </ul>
+        </nav>
+    </div>
+    <div id="main-content" class="seccion">
+        <h1 = class="Titles">Página de Bienvenida</h1>
+    </div>
+
+    <div id="settings-content" class="seccion">
+        <h1 class="Titles">Configuraciones</h1>    
+        <div id="sidenav_2">
+            <nav>
+                <ul class="Columna_Izquierda_2">
+                    
+                    <div class="logo_navbar">
+                        <img src="https://dcdn-us.mitiendanube.com/stores/805/533/products/sr-x-6b15a84d3b3e85df5217291135041191-640-0.png" alt="Si esta imagen no les carga, puto el que lo lea">
+                    </div>
+
+                    <button class="nav-btn" onclick="mostrarSeccion('main-content')" id="button_home" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5974/5974907.png" alt="">
+                        <br>
+                        <span class="buttons_text">Inicio</span>                        
+                    </button>
+
+                    <button class="nav-btn" onclick="mostrarSubseccionAjustes('profile-btn-content')" id="button_profile" type="button">
+                        <img src="https://cdn-icons-png.freepik.com/512/6522/6522516.png" id="img_profile" alt="">
+                        <span class="button_text_profile">Perfil</span>                        
+                    </button>
+                    
+                    <button class="nav-btn" onclick="mostrarSubseccionAjustes('general-btn-content')" id="button_general" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/256/151/151836.png" alt="">
+                        <br>
+                        <span class="button_text_general">General</span>                        
+                    </button>
+    
+                    <button class="nav-btn" onclick="mostrarSubseccionAjustes('appearance-btn-content')" id="button_appearance" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/512/881/881317.png" alt="">
+                        <br>
+                        <span class="button_text_appearance">Apariencia</span>
+                    </button>
+                </ul>
+            </nav>
+        </div>
+
+        <section id="profile-btn-content" class="subseccion_ajustes">
+            <div>
+                <h1 class="subtitles">Perfil Personal</h1>
+                <form id="basic_information_form" class="profile_forms">
+                    <h2 class="headers_profile_texts">Información básica</h2>
+                    <label for="name_profile">Nombre</label>
+                    <input type="text" placeholder="Pepito" maxlength="30" id="name_profile" class="inputs_profile">
+
+                    <label for="lastname_profile">Apellido</label>
+                    <input type="text" placeholder="Pateatraseros" maxlength="40" id="lastname_profile" class="inputs_profile">
+
+                    <label for="age_profile">Edad</label>
+                    <input type="number" placeholder="69" min="10" max="99" id="age_profile" class="inputs_profile">
+                    
+                    <label for="birthdate_profile">Fecha de nacimiento</label>
+                    <input type="date" id="birthdate_profile">
+
+                    <label for="gender_profile">Género</label>
+                    <input list="géneros disponibles" placeholder="Los líderes del género" id="gender_profile">
+
+                    <datalist id="géneros disponibles">
+                        <option value="Femenino"></option>
+                        <option value="Masculino"></option>
+                        <option value="39 Tipos de Gay"></option>
+                    </datalist>
+                </form>
+                <form id="contact_information" class="profile_forms">
+                    <h2 class="headers_profile_texts">Información de contacto</h2>
+                    <label for="email_profile">Correo electrónico</label>
+                    <input type="email" placeholder="larexuxa@pvtoelquelolea.com" id="email_profile" class="inputs_profile">
+                    
+                    <label for="phone_profile">Télefono</label>
+                    <input type="tel" placeholder="300 123 45678" maxlength="10" id="phone_profile" class="inputs_profile">
+
+                    <label for="country_profile">País</label>
+                    <input type="text" placeholder="No se me ocurrió nada" id="country_profile" class="inputs_profile">
+
+                    <label for="city_profile">Ciudad</label>
+                    <input type="text" placeholder="Tangamandapio" id="city_profile" class="inputs_profile">
+
+                    <label for="adress_profile">Dirección</label>
+                    <input type="text" placeholder="Enrique Segoviano" id="adress_profile" class="inputs_profile">
+
+                    <label for="date_time_profile">Día y hora en los que estás solo(a)</label>
+                    <input type="datetime-local" id="date_time_profile">
+                </form>
+                <form id="change_password" class="profile_forms">
+                    <h2 class="headers_profile_texts">Actualizar contraseña</h2>
+                    <label for="password_profile">Contraseña</label>
+                    <input type="password" placeholder="La de tu banco por favor" id="password_profile" class="inputs_profile">
+                </form>
+            </div>
+        </section>
+
+        <section id="general-btn-content" class="subseccion_ajustes">
+            <h1 class="subtitles">Ajustes Generales</h1>
+            <form id="user_selection">
+
+                <div class="selections" id="language-selector">
+                    <label for="language">Idioma</label>
+                    <select id="language">
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                    </select>
+                </div>
+
+                <div class="selections">
+                    <label for="fechaHora">Fecha y hora</label>
+                    <input type="datetime-local" id="fechaHora">
+                </div>
+
+                <div class="selections">
+                    <span>Notificaciones</span>
+                    <div>
+                        <span>No</span>
+                        <label class="switch">
+                            <input type="checkbox" id="toggle_button">
+                            <span class="slider round"></span>
+                        </label>
+                        <span>Si</span>
+                    </div>
+                    <input type="radio" id="option_1" name="group_1" value="value_1">
+                    <label for="option_1">De sonido</label><br>
+
+                    <input type="radio" id="option_2" name="group_1" value="value_2">
+                    <label for="option_2">En pantalla</label><br>
+
+                    <input type="radio" id="option_3" name="group_1" value="value_1">
+                    <label for="option_3">A tu correo</label><br>
+                </div>
+                
+                
+                <div class="selections">
+                    <span>Habilitar o Deshabilitar opciones</span>
+                    <div>
+                        <input type="checkbox" id="automatic_save">
+                        <label for="automatic_save">Guardado Automático</label>
+
+                        <input type="checkbox" id="cloud_sync">
+                        <label for="cloud_sync">Sincronización con la nube</label>
+
+                        <span>Mods</span>
+                        <span>Ojalá esto lo tuviera en la vida real</span>
+
+                        <input type="checkbox" id="infinite_money">
+                        <label for="infinite_money">Dinero infinito</label>
+
+                        <input type="checkbox" id="time_travel">
+                        <label for="time_travel">Viajar en el tiempo</label>
+
+                        <input type="checkbox" id="perfect_health">
+                        <label for="perfect_health">Salud Perfecta</label>
+
+                        <input type="checkbox" id="police_immunity">
+                        <label for="police_immunity">Inmune a los Policías</label>
+
+                        <input type="checkbox" id="no_taxes">
+                        <label for="no_taxes">No tener Impuestos Nunca</label>
+
+                        <input type="checkbox" id="loved_by_everyone">
+                        <label for="loved_by_everyone">Ser querido por todo el mundo</label>
+
+                        <input type="checkbox" id="gay">
+                        <label for="gay">if your check this, you're gay</label>
+                    </div>
+                    
+                    <div>
+                        <span>🤨🏳️‍🌈? Tus padres lo saben?</span>
+                        <br>
+
+                        <input type="radio" id="option_yes" name="group_2" value="value_1">
+                        <label for="option_yes">Si</label><br>
+
+                        <input type="radio" id="option_no" name="group_2" value="value_2">
+                        <label for="option_no">No</label><br>
+
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <section id="appearance-btn-content" class="subseccion_ajustes">
+            <h1 class="subtitles">Cambiar apariencia</h1>
+            <form>
+                <div id="style">
+                    <button class="style-btn-dark" id="button_dark" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5262/5262027.png" alt="Botón modo oscuro">
+                        <br>
+                        <span class="buttons_text_style">Oscuro</span>                        
+                    </button>
+
+                    <button class="style-btn-light" id="button_light" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/256/5558/5558234.png" alt="Botón modo oscuro">
+                        <br>
+                        <span class="buttons_text_style">Claro</span>                        
+                    </button>
+
+                    <button class="style-btn-system" id="button_system" type="button">
+                        <img src="https://cdn-icons-png.flaticon.com/512/6077/6077095.png" alt="Botón modo oscuro">
+                        <br>
+                        <span class="buttons_text_style">Sistema</span>                        
+                    </button>
+                </div>
+
+                <div id="fonts">
+                    <label for="font-selector">Fuentes:</label>
+                    <input list="font-list" id="font-selector" placeholder="Selecciona una fuente">
+
+                    <datalist id="font-list">
+                        <option value="Arial">
+                        <option value="Helvetica">
+                        <option value="Times New Roman">
+                        <option value="Courier New">
+                        <option value="La de los deseos">
+                        <option value="Mi tía me lo contó">
+                        <option value="Cre an me">
+                        <option value="Verdana">
+                        <option value="Georgia">
+                        <option value="Tahoma">
+                        <option value="Trebuchet MS">
+                        <option value="Impact">
+                        <option value="Lucida Console">
+                        <option value="Comic Sans MS">
+                    </datalist>
+
+                    <label for="font-size-selector">Tamaño de fuente:</label>
+                    <input list="font-size-list" id="font-size-selector" placeholder="Selecciona un tamaño... de fuente🤨">
+
+                    <datalist id="font-size-list">
+                        <option value="8">
+                        <option value="9">
+                        <option value="10">
+                        <option value="11">
+                        <option value="12">
+                        <option value="14">
+                        <option value="16">
+                        <option value="18">
+                        <option value="20">
+                        <option value="22">
+                        <option value="24">
+                        <option value="26">
+                        <option value="28">
+                        <option value="30">
+                    </datalist>
+                </div>
+
+                <div id="background_img">
+                    <label for="img_selector">Imagen de fondo</label>
+                    <input type="file" id="img_selector">
+
+                    <label for="img_selector">Imagen de fondo</label>
+                    <input type="url" id="img_selector">
+                </div>
+            </form>
+        </section>
+    </div>
+
+
+    <script>
+        function mostrarSeccion(id) {
+            const secciones = document.querySelectorAll('.seccion');
+            secciones.forEach(s => {
+                s.classList.remove('activa');
+                s.setAttribute('aria-hidden', 'true');
+            });
+
+            const target = document.getElementById(id);
+            if (!target) {
+                console.warn('Sección no encontrada:', id);
+                return;
+            }
+            target.classList.add('activa');
+            target.setAttribute('aria-hidden', 'false');
+        }
+        // Página inicial Home
+        document.addEventListener('DOMContentLoaded', () => {
+            mostrarSeccion('main-content');
+        });
+    </script>
+
+    <script>
+        function mostrarSubseccionAjustes(id) {
+            // Oculta todas las subsecciones
+            document.querySelectorAll('.subseccion_ajustes').forEach(s => {
+                s.classList.remove('activa');
+                s.setAttribute('aria-hidden', 'true');
+            });
+
+            // Muestra la seleccionada
+            const target = document.getElementById(id);
+            if (!target) {
+                console.warn('Sección no encontrada:', id);
+                return;
+            }
+            target.classList.add('activa');
+            target.setAttribute('aria-hidden', 'false');
+        }
+    </script>
+
+
+    <script>
+    // Esperar a que cargue todo el DOM
+    document.addEventListener('DOMContentLoaded', function () {
+      // Seleccionar todos los botones con clase .nav-btn y .styles-btn
+      const botonesNav = document.querySelectorAll('.nav-btn');
+
+      botonesNav.forEach(function(boton) {
+        boton.addEventListener('click', function() {
+          // Quitar la clase 'seleccionado' de todos
+          botonesNav.forEach(b => b.classList.remove('seleccionado'));
+
+          // Agregar la clase 'seleccionado' solo al clicado
+          this.classList.add('seleccionado');
+        });
+      });
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const botonesApariencia = document.querySelectorAll('.style-btn-dark, .style-btn-light, .style-btn-system');
+        botonesApariencia.forEach(boton => {
+            boton.addEventListener('click', function() {
+                // Quitar 'seleccionado' de todos
+                botonesApariencia.forEach(b => b.classList.remove('seleccionado'));
+                // Marcar solo el que se ha pulsado
+                this.classList.add('seleccionado');
+            });
+        });
+    });
+  </script>
+
+  <script>
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const input = document.getElementById('fechaHora');
+  
+        // Obtener fecha y hora actuales en formato "YYYY-MM-DDTHH:MM"
+        const ahora = new Date();
+        const zonaLocal = new Date(ahora.getTime() - ahora.getTimezoneOffset() * 60000)
+        .toISOString()
+        .slice(0, 16);
+
+        input.value = zonaLocal; // asigna el valor al input
+    });
+</script>
+
+
+</body>
+
+
+</html>
